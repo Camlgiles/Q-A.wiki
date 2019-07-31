@@ -32,7 +32,7 @@
 
 •	index on author_id
 
-## comments 
+## answers
 
 |column name    | data type  |  details  |
 |---|---|---|
