@@ -16,6 +16,4 @@ Logged in users can edit existing answers
 5. Dashboard and Profile (08/07/2019, 2 days)
 Users have a private dashboard of other user's questions
 Users have a public profile of their own questions
-6. Search Users (08/08/2018, 1 day)
-Users can search for other users through text to see that user's profile
-7. Production README (08/09/2019)
+6. Production README (08/09/2019)
